@@ -1,5 +1,9 @@
 # CNAPP Dashboard
 
+**Live demo:** https://accuknox-cnapp-dashboard-seven.vercel.app/
+
+![CNAPP Dashboard](docs/dashboard.png)
+
 A dynamic dashboard built for the AccuKnox Front-End Trainee assignment.
 The dashboard is driven by JSON: categories contain widgets, and widgets
 can be added, removed, hidden and searched at runtime. The user's layout
