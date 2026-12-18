@@ -1,0 +1,177 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "tab": "CSPM",
+      "widgets": [
+        {
+          "data": [
+            {
+              "color": "#2563eb",
+              "label": "Connected",
+              "value": 2
+            },
+            {
+              "color": "#cbd5e1",
+              "label": "Not Connected",
+              "value": 0
+            }
+          ],
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "totalLabel": "2 Total",
+          "type": "donut"
+        },
+        {
+          "data": [
+            {
+              "color": "#dc2626",
+              "label": "Failed",
+              "value": 1689
+            },
+            {
+              "color": "#f59e0b",
+              "label": "Warning",
+              "value": 68
+            },
+            {
+              "color": "#94a3b8",
+              "label": "Not available",
+              "value": 36
+            },
+            {
+              "color": "#16a34a",
+              "label": "Passed",
+              "value": 8066
+            }
+          ],
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "totalLabel": "9859 Total",
+          "type": "donut"
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "tab": "CWPP",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "type": "empty"
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "type": "empty"
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "tab": "Image",
+      "widgets": [
+        {
+          "data": [
+            {
+              "color": "#991b1b",
+              "label": "Critical",
+              "value": 120
+            },
+            {
+              "color": "#dc2626",
+              "label": "High",
+              "value": 450
+            },
+            {
+              "color": "#f59e0b",
+              "label": "Medium",
+              "value": 600
+            },
+            {
+              "color": "#facc15",
+              "label": "Low",
+              "value": 300
+            }
+          ],
+          "headline": "1470 Total Vulnerabilities",
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "type": "bar"
+        },
+        {
+          "data": [
+            {
+              "color": "#991b1b",
+              "label": "Critical",
+              "value": 1
+            },
+            {
+              "color": "#dc2626",
+              "label": "High",
+              "value": 1
+            },
+            {
+              "color": "#f59e0b",
+              "label": "Medium",
+              "value": 0
+            },
+            {
+              "color": "#facc15",
+              "label": "Low",
+              "value": 0
+            }
+          ],
+          "headline": "2 Total Images",
+          "id": "image-security",
+          "name": "Image Security Issues",
+          "type": "bar"
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "name": "Ticket Dashboard",
+      "tab": "Ticket",
+      "widgets": [
+        {
+          "id": "open-tickets",
+          "name": "Open Tickets",
+          "type": "bar",
+          "headline": "24 Total Tickets",
+          "data": [
+            {
+              "label": "Critical",
+              "value": 3,
+              "color": "#991b1b"
+            },
+            {
+              "label": "High",
+              "value": 7,
+              "color": "#dc2626"
+            },
+            {
+              "label": "Medium",
+              "value": 9,
+              "color": "#f59e0b"
+            },
+            {
+              "label": "Low",
+              "value": 5,
+              "color": "#16a34a"
+            }
+          ]
+        },
+        {
+          "id": "ticket-sla",
+          "name": "Ticket SLA Status",
+          "type": "empty"
+        }
+      ]
+    }
+  ]
+}
